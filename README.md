@@ -4,11 +4,11 @@
 
 **Cut sprite & sticker sheets into separate images — right in your browser.**
 
-### [▶&nbsp; Open Kyro's Spriter](https://raccoon-hero.github.io/kyro-spriter/)
+### [▶&nbsp; Open Kyro's Spriter](https://kyrofuori.github.io/kyro-spriter/)
 
-[Try it with the example sheet](https://raccoon-hero.github.io/kyro-spriter/?example&select=2) · English / Українська · No install, no upload
+[Try it with the example sheet](https://kyrofuori.github.io/kyro-spriter/?example&select=2) · English / Українська · No install, no upload
 
-<a href="https://raccoon-hero.github.io/kyro-spriter/?example&select=2"><img src="docs/screenshot.webp" alt="Kyro's Spriter with an example sticker sheet cut into 25 stickers, one selected with its PNG and Telegram download buttons" width="100%"></a>
+<a href="https://kyrofuori.github.io/kyro-spriter/?example&select=2"><img src="docs/screenshot.webp" alt="Kyro's Spriter with an example sticker sheet cut into 25 stickers, one selected with its PNG and Telegram download buttons" width="100%"></a>
 
 </div>
 
